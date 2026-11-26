@@ -270,7 +270,7 @@ ZMK_MACRO(leader_sft, bindings = <&sk LSHFT &leader>;)
       bindings = <
     ___             ___             ___             ___             ___             ___                             &kp N1                          &kp R           &kp Q           &kp N           &kp E           &kp T           &kp TAB
     ___             ___             ___             ___             ___             ___             &kp N2          &kp N5          &kp N4          &kp F           &kp A           &kp W           &kp D           &kp G           &kp LSHIFT
-    ___             ___             ___             ___             ___             ___             ___             &kp N3                          &kp B           &kp X           &kp S           &kp C           &kp M           &kp /
+    ___             ___             ___             ___             ___             ___             ___             &kp N3                          &kp B           &kp X           &kp S           &kp C           &kp M           &kp FSLH
                                                     ___             ___             ___                                                             &kp SPACE       &to DEF         ___
       >;
       sensor-bindings = <&rsr_vol &rsr_trans>;
